@@ -1,0 +1,4 @@
+/*
+  Permissions-Policy: camera=*, microphone=*
+  Content-Security-Policy: frame-ancestors *
+  Cross-Origin-Resource-Policy: cross-origin
